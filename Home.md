@@ -1,5 +1,4 @@
-# Introduction To Game Programming
-# 201 Assessment 1
+# Introduction To Game Programming 201 Assessment 1
 ## Proposal
 ### Date: May 14th 2025
 #### Prepared by: Shanon Williams
