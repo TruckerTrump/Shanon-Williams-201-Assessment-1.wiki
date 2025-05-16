@@ -36,14 +36,26 @@
 
 
 
+
+
+
+
+
 # 1.	Introduction
+
+### 1.0 **Executive Summary:**
+This Game sets out to be different from most games whiles its very similar to the game the forest its more realistic in when it comes to the survival mechanics we want realistic horror survival game-play. 
+
+**Is there a story?** Yes there is in some part You high-side a ship on an unknown island risking your life finding out the horrors of this island finding out there are lab grown monsters made for war the labs power has been cut its your jobs to find this lab restore power in hoping to get a distress signal out in hoping someone will save you that is the story you make your own story as you go along from there. The way you play is how the story plays out you may reach the lab you might die trying.
+
+**Is it based on any ideas or a reference to anything?** Not really nothing from me or anybody else you could say its based off other games influences like the forest for world building and outlast for the horror side but that is only because we've played them for many hours.     
 
 ### 1.1	**Mission Statement:** 
 
 Today I’m here to explain our mission with this project. Our project is a small survival game surviving the forest full of lab grown dinosaurs and monsters after your ship high sides on the beach the main goal of said game project is to reach the very lab these monstrosities were made in activate the power and send a distress signal out in hopes someone will hear it to be rescued.
 
 ### 1.2	**High Concept:**
-In this Video Game Project, we are making a survival game surviving a forest full of dinosaurs an monsters after a ship you are on high sides on an island that was not seen on maps of GPS, your goal? Survive by any means possible using anything and everything you find. Weather that be stealth play or all-out war with craft able weapons that’s totally up to the player at the time. This game is like the game the Forrest in many ways it has a lot of inspiration from those games but is a lot more realistic and horror like we want it to have real gritty graphics to immerse the player into the game to really make them feel as if they are there in that situation we are looking at giving the player a good scare. Our target audience for this game are horror game enthusiasts and hardcore survival game players whiles still appealing to the new players.
+In this Video Game Project, we are making a survival game surviving a forest full of dinosaurs an monsters after a ship you are on high sides on an island that was not seen on maps of GPS, your goal? Survive by any means possible using anything and everything you find. Weather that be stealth play or all-out war with craft able weapons that’s totally up to the player at the time. This game is like the game the Forest in many ways it has a lot of inspiration from those games but is a lot more realistic and horror like we want it to have real gritty graphics to immerse the player into the game to really make them feel as if they are there in that situation we are looking at giving the player a good scare. Our target audience for this game are horror game enthusiasts and hardcore survival game players whiles still appealing to the new players.
 
 ### 1.3	**Selling Points:**
 I’ve made a short list of features from this title that so far are my favourite.
@@ -89,4 +101,6 @@ Here you see the Main Menu screen for our little game we are creating I want to 
 
 ![](https://github.com/TruckerTrump/Shanon-Williams-201-Assessment-1/blob/main/Screenshot%202025-05-16%20150754.png)
 **Screenshot 3:** The HUD health armor up the top left of the screen red is health bar green is armor bar if your lucky enough to get it. Now map the map will only show up if you craft or find one other then that it wont show up. We want the players work for the idea of where they are lastly the equipment bar it grows the more storage space you get shows little pictures of the what you choose to have in there.
+
+Here is the link for Figma: https://www.figma.com/design/0hFXm9yTB4ivlUfbM72UnS/201-Assessment-1-Shanon-Williams.?node-id=0-1&t=QC7VsqJH2Lv4Ufnv-1
 
