@@ -48,7 +48,15 @@ This Game sets out to be different from most games whiles its very similar to th
 
 **Is there a story?** Yes there is in some part You high-side a ship on an unknown island risking your life finding out the horrors of this island finding out there are lab grown monsters made for war the labs power has been cut its your jobs to find this lab restore power in hoping to get a distress signal out in hoping someone will save you that is the story you make your own story as you go along from there. The way you play is how the story plays out you may reach the lab you might die trying.
 
-**Is it based on any ideas or a reference to anything?** Not really nothing from me or anybody else you could say its based off other games influences like the forest for world building and outlast for the horror side but that is only because we've played them for many hours.     
+**Is it based on any ideas or a reference to anything?** Not really nothing from me or anybody else you could say its based off other games influences like the forest for world building and outlast for the horror side but that is only because we've played them for many hours.
+
+**Does it Aim so solve any problems?** Our game aims to solve border and keep the player invested in something but if your meaning real world problems like wars or hunger no. Its a video-Game.
+
+**Whats good about it?** For me and my team mate the best thing about this is my team mate came up with the idea and I automatically fell in love with the idea and pushed for it but in game wish whats good about it? It keeps the mind sharp your always on your feet with it one wrong move your a done son.
+
+**Why is this project the one you decided to do?** Well like said in the above question we both fell in love with it when the idea came up so of course we are going to do it we saw it in our heads and couldn't resist.     
+
+
 
 ### 1.1	**Mission Statement:** 
 
