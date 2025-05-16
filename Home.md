@@ -87,6 +87,6 @@ Here you see the Main Menu screen for our little game we are creating I want to 
  ![](https://github.com/TruckerTrump/Shanon-Williams-201-Assessment-1/blob/main/Screenshot%202025-05-16%20150741.png)
 **Screenshot 2:** This shows our pause menu more green we want the same look al through the game. 
 
-
+![](https://github.com/TruckerTrump/Shanon-Williams-201-Assessment-1/blob/main/Screenshot%202025-05-16%20150754.png)
 **Screenshot 3:** The HUD health armor up the top left of the screen red is health bar green is armor bar if your lucky enough to get it. Now map the map will only show up if you craft or find one other then that it wont show up. We want the players work for the idea of where they are lastly the equipment bar it grows the more storage space you get shows little pictures of the what you choose to have in there.
 
