@@ -80,7 +80,8 @@ Core Functionality / Mechanisms
 -	Crafting Mechanic: For crafting building supplies and weapon parts.
 
 ## 4.	**UI**
- 
+
+![](https://github.com/TruckerTrump/Shanon-Williams-201-Assessment-1/blob/main/Screenshot%202025-05-16%20150717.png)
 **Screenshot 1:**
 Here you see the Main Menu screen for our little game we are creating I want to go over a few things UI placement and what not now UI placement is about standard for very early game screenshots things could change but we decided to go with the green matching the forest/ jungle vibes of the game these screenshots im posting now were made in figma ill leave a view link below to few them properly we have a picture of a dark forest something that the players are likely to see in the game our name Vedem Gaming this is the name we will use. Our company per say.
  
